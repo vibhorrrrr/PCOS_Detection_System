@@ -4,6 +4,8 @@ Checks a person's answers against the **2023 International Evidence-based Guidel
 estimates how often people with similar answers had PCOS (with an honest uncertainty range), and quotes what the
 guideline recommends, with page numbers.
 
+**Try it live: https://pcos-companion.streamlit.app**
+
 > Information to discuss with a clinician, not a diagnosis. PCOS is diagnosed by a clinician after ruling out
 > other conditions.
 

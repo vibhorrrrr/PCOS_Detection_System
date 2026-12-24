@@ -69,6 +69,7 @@ def cycle_strip(length: int | None, years_since_menarche: float | None = None) -
               f'<text x="{x0 + (21 + upper) / 2 * scale:.1f}" y="13" font-size="10" text-anchor="middle" fill="{SAGE}">'
               f"normal: next period 21-{upper} days later</text>")
     if not length:
+        window = ""  # nothing to compare against yet
         body = f'<text x="{w / 2}" y="45" text-anchor="middle" font-size="11" fill="{MUTED}">Turn on "I know my usual cycle length" to see it drawn</text>'
         verdict = ""
     else:
