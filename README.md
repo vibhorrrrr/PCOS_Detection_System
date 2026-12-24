@@ -13,6 +13,12 @@ guideline recommends, with page numbers.
 
 ## What it does
 
+Everything updates live as you answer: tap chips instead of filling a form, watch three overlapping circles (one
+per guideline criterion) fill in, see your cycle drawn against the guideline's normal 21-35 day window, and see
+the estimate as 100 people with the uncertainty shaded in. A "what if" panel shows how the estimate responds to
+one changed answer (an association, not a cause).
+
+
 1. **Guideline criteria.** In adults, PCOS needs two of: ovulatory dysfunction, hyperandrogenism, and polycystic
    ovaries on ultrasound or a raised AMH (guideline p.4). Each criterion is shown as met, not met or not settled,
    with the reason, the next test that would settle it, and the page it comes from. The guideline's age rules are
