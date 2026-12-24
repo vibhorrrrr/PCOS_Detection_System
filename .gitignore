@@ -1,13 +1,12 @@
-# 1. Ignore the Virtual Environment (Too big, not needed)
-venv/
 __pycache__/
-
-# 2. Ignore the Image Dataset (Too big for GitHub)
-data/images/
-
-# 3. Ignore System Files
-.DS_Store
-*.log
-
-# Ignore Streamlit secrets
+*.pyc
+.venv/
+venv/
+.env
 .streamlit/secrets.toml
+data/cases.db
+data/pcos_history.db
+data/images/
+models/model_registry.json
+.pytest_cache/
+.ruff_cache/

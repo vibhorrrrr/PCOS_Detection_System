@@ -1,0 +1,114 @@
+{
+  "dataset": {
+    "patients": 541,
+    "pcos": 177,
+    "source": "Kerala, India (Kaggle: PCOS without infertility)"
+  },
+  "questionnaire": {
+    "features": [
+      "Age",
+      "BMI",
+      "Cycle_Length",
+      "Cycle_Irregular",
+      "Weight_Gain",
+      "Hirsutism",
+      "Hair_Loss",
+      "Acne",
+      "Skin_Darkening",
+      "Fast_Food",
+      "Exercise"
+    ],
+    "n": 541,
+    "positives": 177,
+    "auc": 0.886881480101819,
+    "auc_lo": 0.8556142130565093,
+    "auc_hi": 0.9138784344025432,
+    "sensitivity": 0.6892655367231638,
+    "specificity": 0.9038461538461539,
+    "brier": 0.12272305019913522,
+    "calibration": [
+      [
+        0.08625010979170132,
+        0.08650519031141868,
+        289
+      ],
+      [
+        0.2849346640405685,
+        0.2894736842105263,
+        76
+      ],
+      [
+        0.5127641256188921,
+        0.5681818181818182,
+        44
+      ],
+      [
+        0.7027869396307164,
+        0.6862745098039216,
+        51
+      ],
+      [
+        0.8890700286721739,
+        0.8641975308641975,
+        81
+      ]
+    ]
+  },
+  "questionnaire_plus_clinic": {
+    "features": [
+      "Age",
+      "BMI",
+      "Cycle_Length",
+      "Cycle_Irregular",
+      "Weight_Gain",
+      "Hirsutism",
+      "Hair_Loss",
+      "Acne",
+      "Skin_Darkening",
+      "Fast_Food",
+      "Exercise",
+      "Waist_Hip",
+      "LH_FSH",
+      "AMH",
+      "TSH",
+      "PRL",
+      "Follicles_L",
+      "Follicles_R"
+    ],
+    "n": 541,
+    "positives": 177,
+    "auc": 0.9546936114732726,
+    "auc_lo": 0.9361203424665487,
+    "auc_hi": 0.969086070484025,
+    "sensitivity": 0.8248587570621468,
+    "specificity": 0.9368131868131868,
+    "brier": 0.07532727308232867,
+    "calibration": [
+      [
+        0.0453814358143919,
+        0.046875,
+        320
+      ],
+      [
+        0.29196095265978894,
+        0.25,
+        36
+      ],
+      [
+        0.5072096262363537,
+        0.5,
+        36
+      ],
+      [
+        0.6826029411546621,
+        0.7777777777777778,
+        27
+      ],
+      [
+        0.9448960569025894,
+        0.9344262295081968,
+        122
+      ]
+    ]
+  }
+}
